@@ -1,0 +1,17 @@
+{
+  "name": "Fortunary — Dream Almanac & 4D/TOTO",
+  "short_name": "Fortunary",
+  "description": "Turn your dreams into Singapore 4D & TOTO numbers. 10,000 dream meanings in English and Chinese, plus a fresh daily reading.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1B1F3B",
+  "theme_color": "#1B1F3B",
+  "lang": "en",
+  "categories": ["entertainment", "lifestyle"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
